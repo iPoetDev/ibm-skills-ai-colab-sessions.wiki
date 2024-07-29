@@ -25,6 +25,9 @@
 
 - [Libraries]()
 - [Environment]()
+
+## Notebooks Requirements
+
 - [Jupyter](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Local-Jupyter)
    - [Install]()
    - [Configure]()
