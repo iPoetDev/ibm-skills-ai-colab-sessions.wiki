@@ -2,9 +2,8 @@
 
 Welcome to the [ibm-skills-ai-colab-sessions](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions) technical wiki!
 
-### Quick Start
-
-To run these repository notebooks, with zero configuration, go to [Quick Start](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Quick-Start)
+> ### Quick Start
+> To run these repository notebooks, with zero configuration, go to [Quick Start](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Quick-Start)
 
 ## Repo: **Programme for Artificial Intelligence 2024**
 - [Readme](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions)
