@@ -2,9 +2,13 @@ Welcome to the ibm-skills-ai-colab-sessions wiki!
 
 > **Purpose**: To support the hardware architectural and technical requirements for running [*Jupyter Notebooks*]() locally and remotely, with the view define, stand up and execute Machine Learning models and define areas of constraints/limitations for such.
 
+<br>
+
 ### Quick Start
 
 To run these repository notebooks, with zero configuration, go to [Quick Start](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Quick-Start)
+
+<br>
 
 > <hr>
 > <hr>
@@ -16,7 +20,7 @@ To run these repository notebooks, with zero configuration, go to [Quick Start](
 | Framework/Library | CPU | RAM | Storage | GPU | Python Version |
 |-------------------|-----|-----|---------|-----|----------------|
 | SciKit-Learn | 1 GHz dual-core | 4 GB | 5 GB | Not required | 3.8+ |
-| Hugging Face (Accelerate & Transformers) | 2 GHz quad-core | 8 GB | 10 GB | Not required | 3.7+ |
+| Hugging Face <br> (Accelerate & Transformers) | 2 GHz quad-core | 8 GB | 10 GB | Not required | 3.7+ |
 | TensorFlow/Keras | 1.5 GHz dual-core | 4 GB | 8 GB | Optional | 3.8-3.11 |
 | PyTorch | 1.5 GHz dual-core | 4 GB | 5 GB | Not required | 3.8+ |
 
@@ -25,7 +29,7 @@ To run these repository notebooks, with zero configuration, go to [Quick Start](
 | Framework/Library | CPU | RAM | Storage | GPU | Python Version |
 |-------------------|-----|-----|---------|-----|----------------|
 | SciKit-Learn | 2.5 GHz quad-core+ | 16 GB+ | 20 GB+ SSD | Not required | 3.8+ |
-| Hugging Face (Accelerate & Transformers) | 3.5 GHz octa-core+ | 32 GB+ | 50 GB+ SSD | NVIDIA, 8 GB+ VRAM | 3.7+ |
+| Hugging Face <br> (Accelerate & Transformers) | 3.5 GHz octa-core+ | 32 GB+ | 50 GB+ SSD | NVIDIA, 8 GB+ VRAM | 3.7+ |
 | TensorFlow/Keras | 3.5 GHz quad-core+ | 16 GB+ | 50 GB+ SSD | NVIDIA, 4 GB+ VRAM | 3.8-3.11 |
 | PyTorch | 3.5 GHz quad-core+ | 16 GB+ | 20 GB+ SSD | NVIDIA, 4 GB+ VRAM | 3.8+ |
 
