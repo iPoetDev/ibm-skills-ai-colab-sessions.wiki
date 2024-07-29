@@ -13,8 +13,7 @@ Setup Local Notebook Workspace
    6.1 Create/Import a (New) Jupyter Notebook
    6.2 Choose your Notebook's Kernel
 
-> Sources: [1] [Video: How To Setup & Run Jupyter Notebooks in VS Code w/ Virtual Environment & Kernels (Remote & Local) - Devin Schumacher](https://youtu.be/-j6y-5t37os)  
-> Sources: [2][Article: How To Setup & Run Jupyter Notebooks in VS Code w/ Virtual Environment & Kernels (Remote & Local) - devinschumacher.com](https://devinschumacher.com/how-to-setup-jupyter-notebook-virtual-environment-vs-code-kernels/)
+
 
 ## Install Jupyter
 
@@ -250,9 +249,167 @@ python -m pip install --upgrade pip
 # VS CODE prompts you to set it as default for the project, hit yes
 ```
 
+### Kernels
+
+### 3. Install `ipykernel`
+
+- Provides the Python kernel that allows Jupyter to execute Python code
+- The IPython kernel, provided by ipykernel, is the default kernel used for executing Python code in Jupyter.
+- Kernels must match Python environment, so hence using a name `venv` environement is critical for correct package dependencies.
+
+1. Install Kernels: iPython <sup>1, 2</sup>
+
+```bash
+pip3 install ipykernel
+```
+
+> <hr>
+
+<details>
+<summary> Install log</summary>
+<pre>Installing collected packages: 
+wcwidth, 
+pywin32, 
+pure-eval, 
+traitlets, 
+tornado, 
+six, 
+pyzmq, 
+pygments, 
+psutil, 
+prompt-toolkit, 
+platformdirs, 
+parso, 
+packaging, 
+nest-asyncio, 
+executing, 
+decorator, 
+debugpy, 
+colorama, 
+python-dateutil, 
+matplotlib-inline, 
+jupyter-core, 
+jedi, 
+comm, 
+asttokens, 
+stack-data, 
+jupyter-client, 
+ipython, 
+ipykernel#
+</pre>
+
+<pre>
+Successfully installed 
+asttokens-2.4.1 
+colorama-0.4.6 
+comm-0.2.2 
+debugpy-1.8.2 
+decorator-5.1.1 
+executing-2.0.1 
+ipykernel-6.29.5 
+ipython-8.26.0 
+jedi-0.19.1 
+jupyter-client-8.6.2 
+jupyter-core-5.7.2 
+matplotlib-inline-0.1.7 
+nest-asyncio-1.6.0 
+packaging-24.1 
+parso-0.8.4 
+platformdirs-4.2.2 
+prompt-toolkit-3.0.47 
+psutil-6.0.0 pure-eval-0.2.2 
+pygments-2.18.0 
+python-dateutil-2.9.0.post0 
+pywin32-306 pyzmq-26.0.3 
+six-1.16.0 stack-data-0.6.3 
+tornado-6.4.1 
+traitlets-5.14.3 
+wcwidth-0.2.13</pre>
+</details>
+
+> <hr>
+
+2. Create Name Kernel <sup>1, 2</sup>
+
+```
+# syntax
+# python3 -m ipykernel install --user --name=<projectname>
+
+# example: Create a kernel named 'myproject'
+python3 -m ipykernel install --user --name=myproject
+```
+
+3. List available Kernels
+
+- List Installed Kernels: To see the available kernels, use:
+
+```bash
+jupyter kernelspec list
+
+```
+
+4. Help for Jupyter Kernels
+
+```
+jupyter kernelspec         
+No subcommand specified. Must specify one of: ['list', 'install', 'uninstall', 'remove', 'install-self', 'provisioners']
+
+Manage Jupyter kernel specifications.
+
+Subcommands
+===========
+Subcommands are launched as `jupyter kernelspec cmd [args]`. For information on
+using subcommand 'cmd', do: `jupyter kernelspec cmd -h`.
+
+list
+    List installed kernel specifications.
+install
+    Install a kernel specification directory.
+uninstall
+    Alias for remove
+remove
+    Remove one or more Jupyter kernelspecs by name.
+install-self
+    [DEPRECATED] Install the IPython kernel spec directory for this Python.
+provisioners
+    List available provisioners for use in kernel specifications.
+```
+
 ## Run Jupyter
 
+### IDE & Browser
+
+5. Start Juypter
+
+> Sources: [1,2]
+
+- From Terminal: as follows
+- From Command Panel:
+  - ![alt text](assets/img_Commands_Juypter.png)
+
+
+
 ### CLI
+
+- Start Notebook
+
+```bash
+#!
+jupyter lab
+``` 
+
+> - Accessing Notebook
+> - Localhost or 127.0.0.1
+> - Port: 8889
+
+```bash
+To access the notebook, open this file in a browser:
+        file:///Users/<your username>/Library/Jupyter/runtime/nbserver-15044-open.html
+    Or copy and paste one of these URLs:
+        https://localhost:8889/?token=f1ae910e56381c26a62cfb18f83241076bd11d84f7e8e36e
+     or https://127.0.0.1:8889/?token=f1ae910e56381c26a62cfb18f83241076bd11d84f7e8e36e
+```
+
 
 - Launch with `jupyter lab`
 
@@ -267,19 +424,33 @@ jupyter lab
 
 ![alt text](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/assets/img_Running_JupyterLab_Local.png)
 
-### Launch an Interactive Window
+1. Launch an Interactive Window
 
 - `Ctrl + shift + P` + `Create Interactive Window`
-  - Multiple Workspace folders opened d:\Code\IBMSB, d:\Langs\Node\v20.15.0
-    - Starting interactive window for resource '' with controller `'.jvsc74a57bd089d947ee5d2aaa1eefb549a877eacfb210543ead6485de83f2532087dfd2eefb.d:\Code\IBMSB\.venv\Scripts\python.exe.d:\Code\IBMSB\.venv\Scripts\python.exe.-m#ipykernel_launcher (Interactive)'`
 
-### Start Jupyter Server
+<details>
+<summary>Run Log</summary>
+Multiple Workspace folders opened {{drive}}:\{{path-to-workspace}}, {{drive}}:{{path-node}}\Node\v20.15.0<br>
+Starting interactive window for resource '' with controller `'.jvsc74a57bd089d947ee5d2aaa1eefb549a877eacfb210543ead6485de83f2532087dfd2eefb.{{drive}}:\{{path-to-workspace}}\.venv\Scripts\python.exe.{{drive}}:\{{path-to-workspace}}\.venv\Scripts\python.exe.-m#ipykernel_launcher (Interactive)'`<br>
+</details>
 
-- `juypter select intrepter to start Jupyter server `0
-  - Process Execution: d:\Code\IBMSB\.venv\Scripts\python.exe -c "import pip;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
-  - Process Execution: d:\Code\IBMSB\.venv\Scripts\python.exe -c "import jupyter;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
-  - Process Execution: d:\Code\IBMSB\.venv\Scripts\python.exe -c "import notebook;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
-  - Process Execution: d:\Code\IBMSB\.venv\Scripts\python.exe -m jupyter kernelspec --version
+2. Start Jupyter Server
 
-### Browser
+<details>
+<summary>Run Log</summary>
+`juypter select intrepter to start Jupyter server `0<br>
+  Process Execution: {{drive}{:\{{path-to-workspace}}\.venv\Scripts\python.exe -c "import pip;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"<br>
+  Process Execution: {{drive}}:\{{path-to-workspace}}\.venv\Scripts\python.exe -c "import jupyter;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"<br>
+  Process Execution: {{drive}}:\{{path-to-workspace}}\.venv\Scripts\python.exe -c "import notebook;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"<br>
+  Process Execution: {Pdrive}}:\{{path-to-workspace}}\.venv\Scripts\python.exe -m jupyter kernelspec --version<br>
+</details>
 
+
+--- 
+> .
+---
+
+## References
+
+> - <sup>1</sup> [Video: How To Setup & Run Jupyter Notebooks in VS Code w/ Virtual Environment & Kernels (Remote & Local) - Devin Schumacher](https://youtu.be/-j6y-5t37os). Last Access: July 2024 <br>
+> - <sup>2</sup> [Article: How To Setup & Run Jupyter Notebooks in VS Code w/ Virtual Environment & Kernels (Remote & Local) - devinschumacher.com](https://devinschumacher.com/how-to-setup-jupyter-notebook-virtual-environment-vs-code-kernels/). Last Access: July 2024
