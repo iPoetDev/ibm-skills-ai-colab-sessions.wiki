@@ -3,7 +3,7 @@
 Welcome to the [ibm-skills-ai-colab-sessions](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions) technical wiki!
 
 ## Repo: **Programme for Artificial Intelligence 2024**
-- [Readme](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/README.md)
+- [Readme](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions)
 - [Sessions](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/Session.md)
 - [All notebooks](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/notebooks-labs/)
 
