@@ -6,4 +6,5 @@ Welcome to the ibm-skills-ai-colab-sessions wiki!
 
 ## Remote Compute
 
+The preferred remote compute platform is Google Research's Colaboratory: <sub>[![GoogleColab](https://img.shields.io/badge/Google-CoLab-0e80c1?logo=googlecolab&logoColor=d39816)](https://colab.research.google.com/ "Google Research: CoLab: Free Compute Credits across CPU/GPU")</sub>.
 
