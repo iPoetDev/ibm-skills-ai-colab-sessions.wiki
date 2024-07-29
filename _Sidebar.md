@@ -4,12 +4,17 @@
 
 * [Quick Start: Launch Notebooks](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Quick-Start)
 
+## Core Requirements
+
+- [Frameworks/Runtimes]()
+- [Session 2 Requirements]()
+- [Session 3 Requirements]()
+- [Session 4 Requirements]()
+
 ## Hardware Compute
 
 * [Remote Compute](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Getting-Started)
 * [Local Compute](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Getting-Started)
-
-## Common Requirements
 
 ## Remote Requirements
 
