@@ -24,7 +24,7 @@ Setup Local Notebook Workspace
 - Use Brew for WSL, Linux, macOS to install
 - Use `venv` per project environments over _user_ enviornments (`--user`) and _system_ level environments for packages.
 
-#### JuypterLab
+### JuypterLab
 
 ```bash
 #!python3
@@ -36,6 +36,9 @@ pip install jupyterlab
 juypter lab
 
 ```
+
+> <hr>
+
 <details>
 <summary>Install Log</summary>
 Installing collected packages:
@@ -150,6 +153,7 @@ D:\Code\IBMSB\.venv\Lib\site-packages\traitlets\traitlets.py:1897: DeprecationWa
 
 </pre>
 </details>
+
 > <hr>
 
 ### Juypter Notebook
@@ -163,6 +167,9 @@ pip install notebook
 
 jupyter notebook
 ```
+
+> <hr>
+
 <details>
 <summary>Install Log</summary>
 Requirement already satisfied as per jupyterlab
