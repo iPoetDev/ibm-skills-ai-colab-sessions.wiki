@@ -1,4 +1,4 @@
-# Wiki: Programme for Artifical Intelligence 2024: Technical Session
+# Wiki: Programme for AI 2024: Technical Sessions
 
 Welcome to the [ibm-skills-ai-colab-sessions](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions) technical wiki!
 
