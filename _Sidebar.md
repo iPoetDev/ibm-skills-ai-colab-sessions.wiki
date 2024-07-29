@@ -11,6 +11,10 @@
 
 ## Common Requirements
 
+## Remote Requirements
+
+### &nbsp;&nbsp;&nbsp; [Google Colab as Remote Platform]()
+
 ## Local Requirements
 
 - [Running Jupyter Locally](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Local-Jupyter)
