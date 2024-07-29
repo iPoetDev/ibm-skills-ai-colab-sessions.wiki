@@ -141,9 +141,10 @@ D:\Code\IBMSB\.venv\Lib\site-packages\traitlets\traitlets.py:1897: DeprecationWa
         http://localhost:8888/lab?token=7ebb81a71da0b99bda657c46dea3a8903d24528a0de6cf41
         http://127.0.0.1:8888/lab?token=7ebb81a71da0b99bda657c46dea3a8903d24528a0de6cf41
 
-[I 2024-07-05 17:53:14.368 ServerApp] Skipped non-installed server(s): bash-language-server, dockerfile-language-server-nodejs, javascript-typescript-langserver, jedi-language-server, 
-    julia-language-server, pyright, python-language-server, python-lsp-server, r-languageserver, 
-    sql-language-server, texlab, typescript-language-server, unified-language-server, vscode-css-languageserver-bin, 
+[I 2024-07-05 17:53:14.368 ServerApp] Skipped non-installed server(s): bash-language-server, dockerfile-language-server-nodejs,
+    javascript-typescript-langserver, jedi-language-server, julia-language-server, 
+    pyright, python-language-server, python-lsp-server, r-languageserver, sql-language-server,
+    texlab, typescript-language-server, unified-language-server, vscode-css-languageserver-bin, 
     vscode-html-languageserver-bin, vscode-json-languageserver-bin, yaml-language-server
 [W 2024-07-05 17:53:36.146 LabApp] Could not determine jupyterlab build status without nodejs
 
