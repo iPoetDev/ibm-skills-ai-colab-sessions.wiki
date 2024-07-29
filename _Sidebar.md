@@ -1,5 +1,9 @@
 # Programme for Artificial Intelligence 2024 | IBM
 
+## Get Started
+
+* [Quick Start: Lauch Notebooks]()
+
 ## Hardware Compute
 
 * [Local Compute](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Getting-Started)
