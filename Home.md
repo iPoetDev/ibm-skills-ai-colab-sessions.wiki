@@ -2,6 +2,39 @@
 
 Welcome to the [ibm-skills-ai-colab-sessions](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions) technical wiki!
 
+## Repo: **Programme for Artificial Intelligence 2024**
+- [Readme](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/README.md)
+- [Sessions](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/Session.md)
+- [All notebooks](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/notebooks-labs/)
+
+### Repository
+
+```text
+📂 ./ (root)
+│ 
+├── 📂 assets/
+│   ├ ... 
+│   └──
+│ 
+├── 📂 modules-examples/
+│   ├ ... 
+│   └──
+│ 
+├── 📂 notebook-labs/
+│   ├── Session1.ipynb
+│   ├── Session2.ipynb
+│   ├── Session3_FineTuning_BERTandGPT.ipynb
+│   ├── Session3_VAE.ipynb
+│   └── Session4___.ipynb
+│   ...
+├── README.md
+│   ...
+├── Session.md
+└── Setup.md   
+```
+
+## Table of Contents
+
 ### [Getting Started](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Getting-Started "")
 #### &nbsp;&nbsp;&nbsp;&nbsp;[Quick Start: Launch Notebooks on Google CoLab](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Quick-Start "")
 ### [Core Requirements]()
@@ -17,7 +50,8 @@ Welcome to the [ibm-skills-ai-colab-sessions](https://github.com/iPoetDev/ibm-sk
 #### &nbsp;&nbsp;&nbsp;&nbsp;[CoLaboratory FAQ ](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Remote-Requirements#colaboratory-faq-2 "") 
 ### [Local Requirements]( "")
 #### &nbsp;&nbsp;&nbsp;&nbsp;[Libraries]( "")
+#### &nbsp;&nbsp;&nbsp;&nbsp;[Environment]( "")
 ####  &nbsp;&nbsp;&nbsp;&nbsp;[Jupyter]( "")
-####  &nbsp;&nbsp;&nbsp;&nbsp;[Install]( "")
-####  &nbsp;&nbsp;&nbsp;&nbsp;[Configure]( "")
-####  &nbsp;&nbsp;&nbsp;&nbsp;[Run]( "")
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Install]( "")
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Configure]( "")
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Run]( "")
