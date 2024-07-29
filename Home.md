@@ -7,7 +7,11 @@ Welcome to the [ibm-skills-ai-colab-sessions](https://github.com/iPoetDev/ibm-sk
 
 ### [Getting Started](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Getting-Started "")
 #### &nbsp;&nbsp;&nbsp;[Quick Start: Launch Notebooks on Google CoLab](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Quick-Start "")
-### [Local Requirements](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Local-Requirements "")
+### [Core Requirememts]()
+#### &nbsp;&nbsp;&nbsp;[Session 2 Requirements]()
+#### &nbsp;&nbsp;&nbsp;[Session 3 Requirements]()
+#### &nbsp;&nbsp;&nbsp;[Session 4 Requirements]()
+### [Compute Requirements](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Local-Requirements "")
 #### &nbsp;&nbsp;&nbsp; [Remote Compute]()
 #### &nbsp;&nbsp;&nbsp; [Local Compute]()
 ### [Remote Requirements](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Remote-Requirements "")
