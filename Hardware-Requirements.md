@@ -12,6 +12,8 @@ The preferred remote compute platform is Google Research's Colaboratory: <sub>[!
 
 ## Local Compute
 
+Hardware requirements for local compute.
+
 1. SciKit-Learn
 2. HuggingFace's Accelerate, Transfomers
 3. TensorFlow & Keras.io
