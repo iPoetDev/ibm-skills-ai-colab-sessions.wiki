@@ -11,7 +11,7 @@
 - [Session 3 Requirements]()
 - [Session 4 Requirements]()
 
-## Hardware Compute
+## Compute Requirements
 
 * [Remote Compute](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Getting-Started)
 * [Local Compute](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Getting-Started)
