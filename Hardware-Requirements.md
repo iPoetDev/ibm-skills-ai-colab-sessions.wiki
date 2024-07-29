@@ -56,7 +56,7 @@ Hardware requirements for local compute.
 
 > <hr>
 
-### SciKit-Learn
+### <ins>SciKit-Learn<ins>
 
 Here's a concise list of the minimum and optimum hardware requirements to run scikit-learn using Jupyter Notebook on Mac, Linux, and Windows:
 
@@ -81,7 +81,7 @@ Notes:
 
 ---
 
-### HuggingFace's Accelerate, Transfomers
+### <ins>HuggingFace's Accelerate, Transfomers</ins>
 
 A concise list of the minimum and optimum hardware requirements to run Hugging Face Accelerate and Transformers:
 
@@ -106,7 +106,7 @@ Notes:
 
 --- 
 
-### TensorFlow & Keras.io
+### <ins>TensorFlow & Keras.io</ins>
 
 A list of the minimum and optimum hardware requirements to run TensorFlow, TensorFlow Keras (version 2.12), and Keras.io v3:
 
@@ -124,7 +124,7 @@ Optimum Requirements:
 - Storage: 50 GB or more SSD
 - Python 3.8-3.11 (for TensorFlow 2.12)
 
-Notes:
+<ins>Notes:</ins>
 - <sup>8</sup> These requirements can vary based on the size and complexity of your models and datasets.
 - <sup>9</sup> For deep learning tasks, a CUDA-capable NVIDIA GPU is highly recommended for significantly faster training and inference.
 - <sup>10</sup> TensorFlow 2.12 supports CUDA 11.2 and cuDNN 8.1 or higher.
@@ -133,7 +133,7 @@ Notes:
 
 --- 
 
-### PyTorch
+### <ins>PyTorch</ins>
 
 A list of the minimum and optimum hardware requirements to run PyTorch for macOS, Linux, and Windows:
 
@@ -152,19 +152,19 @@ Optimum Requirements (all platforms):
 
 #### Platform-specific notes:
 
-**macOS**:
+**<ins>macOS</ins>**:
 - GPU support is limited. Apple Silicon (M1/M2) Macs can use MPS (Metal Performance Shaders) backend for GPU acceleration.
 - Intel Macs don't have native GPU support for PyTorch.
 
-**Linux**:
+**<ins>Linux</ins>**:
 - Best GPU support, especially for NVIDIA GPUs with CUDA.
 - Some support for AMD GPUs through ROCm, but more limited than NVIDIA.
 
-**Windows**:
+**<ins>Windows</ins>**:
 - Good support for NVIDIA GPUs with CUDA.
 - No official support for AMD GPUs.
 
-#### Notes:
+#### <sup>NOTES:</sup>
 
 - <sup>14</sup> GPU is optional but highly recommended for deep learning tasks.
 - <sup>15</sup> Requirements may vary based on the size and complexity of your models and datasets.
