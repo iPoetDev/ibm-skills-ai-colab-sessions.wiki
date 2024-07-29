@@ -2,7 +2,7 @@
 
 ### [Google CoLab](https://colab.research.google.com/) <sup>1</sup>
 
-<sub>[![GoogleColab](https://img.shields.io/badge/Google-CoLab-0e80c1?logo=googlecolab&logoColor=d39816)](https://colab.research.google.com/ "Google Research: CoLab: Free Compute Credits across CPU/GPU")</sub>, or "Colaboratory", allows you to write and execute Python in your browser, with
+<sub>[![GoogleColab](https://img.shields.io/badge/Google-CoLab-0e80c1?logo=googlecolab&logoColor=d39816)](https://colab.research.google.com/ "Google Research: CoLab: Free Compute Credits across CPU/GPU")</sub>, or "Colaboratory", allows you to write and execute Python in your browser, with:
 
 - Zero configuration required
 - Notebooks: [jupyter.org](https://www.jupyter.org/).
