@@ -6,25 +6,12 @@ Welcome to the ibm-skills-ai-colab-sessions wiki!
 
 To run these repository notebooks, with zero configuration, go to [Quick Start](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Quick-Start)
 
-## Remote Compute
-
-The preferred remote compute platform is Google Research's Colaboratory: <sub>[![GoogleColab](https://img.shields.io/badge/Google-CoLab-0e80c1?logo=googlecolab&logoColor=d39816)](https://colab.research.google.com/ "Google Research: CoLab: Free Compute Credits across CPU/GPU")</sub>.
-
-## Local Compute
-
-Hardware requirements for local compute.
-
-1. SciKit-Learn
-2. HuggingFace's Accelerate, Transfomers
-3. TensorFlow & Keras.io
-4. PyTorch
-
+> <hr>
 > <hr>
 
+## Hardware Requirements for Machine Learning Frameworks
 
-# Hardware Requirements for Machine Learning Frameworks
-
-## Minimum Requirements
+### Minimum Requirements
 
 | Framework/Library | CPU | RAM | Storage | GPU | Python Version |
 |-------------------|-----|-----|---------|-----|----------------|
@@ -33,7 +20,7 @@ Hardware requirements for local compute.
 | TensorFlow/Keras | 1.5 GHz dual-core | 4 GB | 8 GB | Optional | 3.8-3.11 |
 | PyTorch | 1.5 GHz dual-core | 4 GB | 5 GB | Not required | 3.8+ |
 
-## Optimum Requirements
+### Optimum Requirements
 
 | Framework/Library | CPU | RAM | Storage | GPU | Python Version |
 |-------------------|-----|-----|---------|-----|----------------|
@@ -47,6 +34,21 @@ Notes:
 2. GPU requirements are generally for NVIDIA GPUs with CUDA support.
 3. macOS has limited GPU support for PyTorch and TensorFlow.
 4. For large models or datasets, more RAM and GPU memory will significantly improve performance.
+
+> <hr>
+
+## Remote Compute
+
+The preferred remote compute platform is Google Research's Colaboratory: <sub>[![GoogleColab](https://img.shields.io/badge/Google-CoLab-0e80c1?logo=googlecolab&logoColor=d39816)](https://colab.research.google.com/ "Google Research: CoLab: Free Compute Credits across CPU/GPU")</sub>.
+
+## Local Compute
+
+Hardware requirements for local compute.
+
+1. SciKit-Learn
+2. HuggingFace's Accelerate, Transfomers
+3. TensorFlow & Keras.io
+4. PyTorch
 
 > <hr>
 
