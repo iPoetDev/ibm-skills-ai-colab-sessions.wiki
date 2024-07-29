@@ -20,3 +20,7 @@ Welcome to the [ibm-skills-ai-colab-sessions](https://github.com/iPoetDev/ibm-sk
 #### &nbsp;&nbsp;&nbsp;&nbsp;[CoLaboratory FAQ ](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Remote-Requirements#colaboratory-faq-2 "") 
 ### [Local Requirements]( "")
 #### &nbsp;&nbsp;&nbsp;&nbsp;[Libraries]( "")
+####  &nbsp;&nbsp;&nbsp;&nbsp;[Jupyter]( "")
+####  &nbsp;&nbsp;&nbsp;&nbsp;[Install]( "")
+####  &nbsp;&nbsp;&nbsp;&nbsp;[Configure]( "")
+####  &nbsp;&nbsp;&nbsp;&nbsp;[Run]( "")
