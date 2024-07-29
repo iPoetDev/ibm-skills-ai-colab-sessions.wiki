@@ -172,3 +172,5 @@ Optimum Requirements (all platforms):
 
 - Anthropic Claude, Sonnet 3.5 (2024) (Free), "Hardware Requirements for (X Library) on Mac, Linux, Windows", Last Accessed: July 2029 https://claude.ai/chat/34691fca-04a4-499d-8871-fab59dbef0ab
   - The stats and requirements were generated for efficiency and AI drive search/pull of information, as well as summation and formatting.
+  - Any issues, mistakes and or hallucination, please open a [ticket].
+  - These stats will be manually checked, best efforts.
