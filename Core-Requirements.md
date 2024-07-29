@@ -40,9 +40,14 @@ The following notebooks where the original by author: <sub>[![GitHub](https://im
 
 ### 3. Session 2: Machine Learning - Unsupervised Learning.
 
-- <sub>[![NumPy](https://img.shields.io/badge/NumPy-2.0-4dabcf?color=4dabcf&logo=numpy&logoColor=4d77cf)](https://numpy.org/ "NumPy: Website: Numerical, Scientic Compute")</sub> <sup>|</sup>
+- <sub>[![NumPy](https://img.shields.io/badge/NumPy-2.0-4dabcf?color=4dabcf&logo=numpy&logoColor=4d77cf)](https://numpy.org/ "NumPy: Website: Numerical, Scientific Compute")</sub> <sup>|</sup>
+    - <sub>[![NumPy](https://img.shields.io/badge/NumPy:%20Linear%20Algebra%20API-2.0-4dabcf?color=4dabcf&logo=numpy&logoColor=4d77cf)](https://numpy.org/ "NumPy: Website: Numerical, Scientific Compute")</sub> <sup>|</sup>
 - <sub>[![Matplotlib](https://img.shields.io/badge/Matplotlib-3.9.1-65baea?color=65baea&logo=matplotlib&logoColor=white)](https://matplotlib.org/stable/ "MatplotLib: Website: Data Visualisation")</sub>
 - <sub>[![SciKit Learn](https://img.shields.io/badge/SciKit-1.5-f89939?colour=f89939&logo=scikit-learn&logoColor=3499cd)](https://scikit-learn.org/stable/index.html  "SciKit-Learn.org Website: Data Analysis, Machine Learning")</sub> <sup> | </sup>
+    - <sub>[![SciKit Learn](https://img.shields.io/badge/SciKit:%20Datasets-1.5-f89939?colour=f89939&logo=scikit-learn&logoColor=3499cd)](https://scikit-learn.org/stable/index.html  "SciKit-Learn.org Website: Data Analysis, Machine Learning")</sub> <sup> | </sup>
+    - <sub>[![SciKit Learn](https://img.shields.io/badge/SciKit:%20Linear%20Models%20API-1.5-f89939?colour=f89939&logo=scikit-learn&logoColor=3499cd)](https://scikit-learn.org/stable/index.html  "SciKit-Learn.org Website: Data Analysis, Machine Learning")</sub> <sup> | </sup>
+    - <sub>[![SciKit Learn](https://img.shields.io/badge/SciKit:%20Cluster%20API-1.5-f89939?colour=f89939&logo=scikit-learn&logoColor=3499cd)](https://scikit-learn.org/stable/index.html  "SciKit-Learn.org Website: Data Analysis, Machine Learning")</sub> <sup> | </sup>
+    - <sub>[![SciKit Learn](https://img.shields.io/badge/SciKit:%20Metris%20Pairwise%20API-1.5-f89939?colour=f89939&logo=scikit-learn&logoColor=3499cd)](https://scikit-learn.org/stable/index.html  "SciKit-Learn.org Website: Data Analysis, Machine Learning")</sub> <sup> | </sup>
 - <sub>[![Pandas](https://img.shields.io/badge/Pandas-2.2.2-00002e?color=00002e&logo=pandas&logoColor=white)](https://pandas.pydata.org/ "Pandas: Website: Data Structures, Data Processing")</sub> <sup>|</sup>
 
 ### 4. Session 3: Introduction to Generative AI
