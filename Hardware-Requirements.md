@@ -1,6 +1,6 @@
 Welcome to the ibm-skills-ai-colab-sessions wiki!
 
-> **Purpose**: To support the architectural and technical requirements for running [*Jupyter Notebooks*]() locally and remotely, with the view define, stand up and execute Machine Learning models and define areas of constraints/limitations for such.
+> **Purpose**: To support the hardware architectural and technical requirements for running [*Jupyter Notebooks*]() locally and remotely, with the view define, stand up and execute Machine Learning models and define areas of constraints/limitations for such.
 
 ### Quick Start
 
@@ -11,6 +11,13 @@ To run these repository notebooks, with zero configuration, go to [Quick Start](
 The preferred remote compute platform is Google Research's Colaboratory: <sub>[![GoogleColab](https://img.shields.io/badge/Google-CoLab-0e80c1?logo=googlecolab&logoColor=d39816)](https://colab.research.google.com/ "Google Research: CoLab: Free Compute Credits across CPU/GPU")</sub>.
 
 ## Local Compute
+
+1. SciKit-Learn
+2. HuggingFace's Accelerate, Transfomers
+3. TensorFlow & Keras.io
+4. PyTorch
+
+> <hr>
 
 ### SciKit-Learn
 
@@ -23,9 +30,10 @@ Minimum Requirements (all platforms):
 - Python 3.8 or higher
 
 Optimum Requirements (all platforms) <sup>1, 2, 3</sup>:
-- CPU: 2.5 GHz quad-core processor or better
-- RAM: 16 GB or more
-- Storage: 20 GB or more SSD
+- CPU: 2.5 GHz quad-core processor or better <sup>2</sup>
+- RAM: 16 GB or more <sup>2</sup>
+- GPU: <sup>3</sup>
+- Storage: 20 GB or more SSD 
 - Python 3.8 or higher
 
 Notes:
@@ -48,8 +56,8 @@ Minimum Requirements:
 
 Optimum Requirements:
 - CPU: 3.5 GHz octa-core processor or better
-- RAM: 32 GB or more
-- GPU: NVIDIA GPU with at least 8 GB VRAM (e.g., RTX 2070 or better)
+- RAM: 32 GB or more <sup>5/sup>
+- GPU: NVIDIA GPU with at least 8 GB VRAM (e.g., RTX 2070 or better) <sup>5, 6, 7</sup>
 - Storage: 50 GB or more SSD
 - Python 3.7 or higher
 
@@ -60,6 +68,8 @@ Notes:
 - <sup>7</sup>The Accelerate library is designed to help run models on various hardware setups, including multi-GPU and TPU configurations.
 
 --- 
+
+### TensorFlow & Keras.io
 
 A list of the minimum and optimum hardware requirements to run TensorFlow, TensorFlow Keras (version 2.12), and Keras.io v3:
 
@@ -72,8 +82,8 @@ Minimum Requirements:
 
 Optimum Requirements:
 - CPU: 3.5 GHz quad-core processor or better
-- RAM: 16 GB or more
-- GPU: NVIDIA GPU with at least 4 GB VRAM (e.g., GTX 1060 or better)
+- RAM: 16 GB or more <sup>13</sup>
+- GPU: NVIDIA GPU with at least 4 GB VRAM (e.g., GTX 1060 or better) <sup>9, 10, 13</sup>
 - Storage: 50 GB or more SSD
 - Python 3.8-3.11 (for TensorFlow 2.12)
 
@@ -88,7 +98,7 @@ Notes:
 
 ### PyTorch
 
-Here's a concise list of the minimum and optimum hardware requirements to run PyTorch for macOS, Linux, and Windows:
+A list of the minimum and optimum hardware requirements to run PyTorch for macOS, Linux, and Windows:
 
 Minimum Requirements (all platforms):
 - CPU: 1.5 GHz dual-core processor
@@ -98,8 +108,8 @@ Minimum Requirements (all platforms):
 
 Optimum Requirements (all platforms):
 - CPU: 3.5 GHz quad-core processor or better
-- RAM: 16 GB or more
-- GPU: NVIDIA GPU with at least 4 GB VRAM (e.g., GTX 1060 or better) <sup>14</sup>
+- RAM: 16 GB or more <sup>16</sup>
+- GPU: NVIDIA GPU with at least 4 GB VRAM (e.g., GTX 1060 or better) <sup>14, 16</sup>
 - Storage: 20 GB or more SSD
 - Python 3.8 or higher
 
@@ -122,3 +132,5 @@ Optimum Requirements (all platforms):
 - <sup>14</sup> GPU is optional but highly recommended for deep learning tasks.
 - <sup>15</sup> Requirements may vary based on the size and complexity of your models and datasets.
 - <sup>16</sup> For large models or datasets, more RAM and GPU memory will significantly improve performance.
+
+*** 
