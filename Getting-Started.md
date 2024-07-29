@@ -59,4 +59,66 @@ Notes:
 - <sup>6</sup> While it's possible to run Transformers on CPU, a CUDA-capable NVIDIA GPU is highly recommended for reasonable performance, especially for training.
 - <sup>7</sup>The Accelerate library is designed to help run models on various hardware setups, including multi-GPU and TPU configurations.
 
+--- 
 
+A list of the minimum and optimum hardware requirements to run TensorFlow, TensorFlow Keras (version 2.12), and Keras.io v3:
+
+Minimum Requirements:
+- CPU: 1.5 GHz dual-core processor
+- RAM: 4 GB
+- Storage: 8 GB free space
+- Python 3.8-3.11 (for TensorFlow 2.12)
+- GPU: Optional, but recommended for better performance
+
+Optimum Requirements:
+- CPU: 3.5 GHz quad-core processor or better
+- RAM: 16 GB or more
+- GPU: NVIDIA GPU with at least 4 GB VRAM (e.g., GTX 1060 or better)
+- Storage: 50 GB or more SSD
+- Python 3.8-3.11 (for TensorFlow 2.12)
+
+Notes:
+- <sup>8</sup> These requirements can vary based on the size and complexity of your models and datasets.
+- <sup>9</sup> For deep learning tasks, a CUDA-capable NVIDIA GPU is highly recommended for significantly faster training and inference.
+- <sup>10</sup> TensorFlow 2.12 supports CUDA 11.2 and cuDNN 8.1 or higher.
+- <sup>12</sup> Keras.io v3 is a multi-backend Keras that can work with TensorFlow, JAX, or PyTorch as the backend. The requirements might slightly vary depending on which backend you choose.
+- <sup>13</sup> For large models or datasets, more RAM and GPU memory will be beneficial.
+
+--- 
+
+### PyTorch
+
+Here's a concise list of the minimum and optimum hardware requirements to run PyTorch for macOS, Linux, and Windows:
+
+Minimum Requirements (all platforms):
+- CPU: 1.5 GHz dual-core processor
+- RAM: 4 GB
+- Storage: 5 GB free space
+- Python 3.8 or higher
+
+Optimum Requirements (all platforms):
+- CPU: 3.5 GHz quad-core processor or better
+- RAM: 16 GB or more
+- GPU: NVIDIA GPU with at least 4 GB VRAM (e.g., GTX 1060 or better) <sup>14</sup>
+- Storage: 20 GB or more SSD
+- Python 3.8 or higher
+
+#### Platform-specific notes:
+
+**macOS**:
+- GPU support is limited. Apple Silicon (M1/M2) Macs can use MPS (Metal Performance Shaders) backend for GPU acceleration.
+- Intel Macs don't have native GPU support for PyTorch.
+
+**Linux**:
+- Best GPU support, especially for NVIDIA GPUs with CUDA.
+- Some support for AMD GPUs through ROCm, but more limited than NVIDIA.
+
+**Windows**:
+- Good support for NVIDIA GPUs with CUDA.
+- No official support for AMD GPUs.
+
+#### Notes:
+
+- <sup>14</sup> GPU is optional but highly recommended for deep learning tasks.
+- <sup>15</sup> Requirements may vary based on the size and complexity of your models and datasets.
+- <sup>16</sup> For large models or datasets, more RAM and GPU memory will significantly improve performance.
