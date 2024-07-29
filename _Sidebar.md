@@ -18,7 +18,8 @@
 
 ## Remote Requirements
 
-### &nbsp;&nbsp;&nbsp; [Google Colab as Remote Platform]()
+- [Google Colab]()
+- [Colab FAQ]()
 
 ## Local Requirements
 
