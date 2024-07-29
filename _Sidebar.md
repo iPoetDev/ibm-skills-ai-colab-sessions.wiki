@@ -7,8 +7,9 @@
 ## Core Requirements
 
 - [Frameworks/Runtimes]()
-- [Session 2 Requirements]()
-- [Session 3 Requirements]()
+- [Session 1 Requirements](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Core-Requirements#2-session-1-python-basics-the-fundamentals)
+- [Session 2 Requirements](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Core-Requirements#3-session-2-machine-learning---unsupervised-learning)
+- [Session 3 Requirements](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Core-Requirements#4-session-3-introduction-to-generative-ai)
 - [Session 4 Requirements]()
 
 ## Compute Requirements
