@@ -250,9 +250,36 @@ python -m pip install --upgrade pip
 # VS CODE prompts you to set it as default for the project, hit yes
 ```
 
-## Run Juypter
+## Run Jupyter
 
 ### CLI
+
+- Launch with `jupyter lab`
+
+```bash
+#!
+jupyter lab
+``` 
+- Create a PWA in Edge, pin to star and task bar.
+- Check the generated URL in terminal
+
+> URI: [Jupyter Lab | LocalHost:8888](http://localhost:8888/lab)
+
+![alt text](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/assets/img_Running_JupyterLab_Local.png)
+
+### Launch an Interactive Window
+
+- `Ctrl + shift + P` + `Create Interactive Window`
+  - Multiple Workspace folders opened d:\Code\IBMSB, d:\Langs\Node\v20.15.0
+    - Starting interactive window for resource '' with controller `'.jvsc74a57bd089d947ee5d2aaa1eefb549a877eacfb210543ead6485de83f2532087dfd2eefb.d:\Code\IBMSB\.venv\Scripts\python.exe.d:\Code\IBMSB\.venv\Scripts\python.exe.-m#ipykernel_launcher (Interactive)'`
+
+### Start Jupyter Server
+
+- `juypter select intrepter to start Jupyter server `0
+  - Process Execution: d:\Code\IBMSB\.venv\Scripts\python.exe -c "import pip;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+  - Process Execution: d:\Code\IBMSB\.venv\Scripts\python.exe -c "import jupyter;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+  - Process Execution: d:\Code\IBMSB\.venv\Scripts\python.exe -c "import notebook;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+  - Process Execution: d:\Code\IBMSB\.venv\Scripts\python.exe -m jupyter kernelspec --version
 
 ### Browser
 
