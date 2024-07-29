@@ -2,7 +2,7 @@
 
 ## Get Started
 
-* [Quick Start: Lauch Notebooks]()
+* [Quick Start: Lauch Notebooks](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Quick-Start)
 
 ## Hardware Compute
 
