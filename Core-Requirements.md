@@ -5,9 +5,8 @@
 - Google Drive and Account
 - GitHub Account <sup>option, preferred</sup>
 
-#### Quick Start
-
-To run these repository notebooks, with zero configuration, go to [Quick Start](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Quick-Start)
+> ### Quick Start
+> To run these repository notebooks, with zero configuration, go to [Quick Start](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Quick-Start)
 
 ### Access to Sessions 1-4
 
