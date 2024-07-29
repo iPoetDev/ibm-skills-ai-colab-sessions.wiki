@@ -194,6 +194,62 @@ pip install voila
 
 ### IDE
 
+#### VSCode Extensions
+
+`3rd Party Bill of Materials - Extensions`
+
+> - ✅ Jupyter (extension ID: ms-toolsai.jupyter)
+> - ✅ Jupyter Notebook Renderers (extension ID: ms-toolsai.jupyter-renderers)
+> - ✅ Jupyter Keymap (extension ID: ms-toolsai.jupyter-keymap)
+> - ✅ Jupyter Cell Tags (extension ID: ms-toolsai.vscode-jupyter-cell-tags)
+> - ✅ Jupyter Slide Show (extension ID: ms-toolsai.vscode-jupyter-slideshow)
+> - ✅ VS Code Jupyter Notebook Previewer (extension ID: jithurjacob.nbpreviewer)
+> - ✅ Juyptext for Notebooks (conguiwu) (extension ID: congyiwu.vscode-jupytext)
+> - ✅ Default Python Kernels for Juypter Notebooks (extension ID: donjayamanne.vscode-default-python-kernel)
+> - ✅ Juypter TOC (extension ID: xelad0m.jupyter-toc)
+
+**Other | Related**
+
+> - ✅ GitHub Issue Notebooks (extension ID: ms-vscode.vscode-github-issue-notebooks)
+> - ✅ Polyglot Notebooks (extension ID: ms-dotnettools.dotnet-interactive-vscode )
+
+## Setup
+
+### 1. Create, activate & select the virtual environment
+
+- Either: i. Clone your repo from GitHub, navigate to and start enabling Python per project
+- Or : ii. Make a new repo directory, initialise Git for project and start enabling Python per project
+
+#### Create `venv`
+
+```bash
+# syntax
+python3 -m venv <virtual environment name>
+
+# example
+# that would create a virtual environment named 'myenv'
+python3 -m venv myenv
+```
+
+```bash
+# Check for Pip Version@Latest
+# > ... via 🐍 v3.12.4 (.venv) 
+
+python -m pip install --upgrade pip
+```
+
+### Activate
+
+```
+# syntax
+# source <virtual environment name>/bin/activate
+
+# example (Windows/pwsh)
+.venv\\Scripts\\activate.ps1
+
+# VS CODE prompts you to set it as default for the project, hit yes
+```
+
 ## Run Juypter
 
 ### CLI
