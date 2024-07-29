@@ -187,3 +187,16 @@ Installing collected packages:
 #!python3
 pip install voila
 ```
+
+## Configure Jupyter
+
+### CLI
+
+### IDE
+
+## Run Juypter
+
+### CLI
+
+### Browser
+
