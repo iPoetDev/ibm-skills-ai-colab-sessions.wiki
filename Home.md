@@ -1,7 +1,4 @@
-[![BLOG LinkedInProgramme of ArtificialIntelligence](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/assets/BLOG_LinkedInProgramme-of-ArtificialIntelligence.png)](https://skillsbuild.org/ "IBM's SkillsBuild: Programme for Artifical Intelligence | 2024. 10 Week Cohort: By Invitation for Partnering Organisations")
-
-
-# Programme for Artifical Intelligence 2024 | IBM SkillsBuild
+# Wiki: Programme for Artifical Intelligence 2024 | IBM SkillsBuild
 
 Welcome to the [ibm-skills-ai-colab-sessions](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions) technical wiki!
 
