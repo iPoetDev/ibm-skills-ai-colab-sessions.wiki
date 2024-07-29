@@ -9,11 +9,9 @@
 * [Remote Compute](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Getting-Started)
 * [Local Compute](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Getting-Started)
 
+## Common Requirements
+
 ## Local Requirements
 
 - [Running Jupyter Locally](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Local-Jupyter)
-
-## Remote Requirments
-
-### Google Colab
 
