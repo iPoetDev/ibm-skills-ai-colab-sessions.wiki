@@ -1,8 +1,7 @@
 ## Remote Requirements
 
-#### Quick Start
-
-To run these repository notebooks, with zero configuration, go to [Quick Start](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Quick-Start)
+> ### Quick Start
+> To run these repository notebooks, with zero configuration, go to [Quick Start](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Quick-Start)
 
 ### [Google CoLab](https://colab.research.google.com/) <sup>1</sup>
 
