@@ -18,7 +18,14 @@ To run these repository notebooks, with zero configuration, go to [Quick Start](
 > <hr>
 > <hr>
 
-## Hardware Requirements for Machine Learning Frameworks
+## Local Compute
+
+Local hardware requirements for Machine Learning Frameworks
+
+1. SciKit-Learn
+2. HuggingFace's Accelerate, Transfomers
+3. TensorFlow & Keras.io
+4. PyTorch
 
 ### Minimum Requirements
 
@@ -43,17 +50,6 @@ Notes:
 2. GPU requirements are generally for NVIDIA GPUs with CUDA support.
 3. macOS has limited GPU support for PyTorch and TensorFlow.
 4. For large models or datasets, more RAM and GPU memory will significantly improve performance.
-
-> <hr>
-
-## Local Compute
-
-Hardware requirements for local compute.
-
-1. SciKit-Learn
-2. HuggingFace's Accelerate, Transfomers
-3. TensorFlow & Keras.io
-4. PyTorch
 
 > <hr>
 
