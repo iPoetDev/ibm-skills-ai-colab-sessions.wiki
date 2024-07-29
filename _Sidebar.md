@@ -22,5 +22,10 @@
 
 ## Local Requirements
 
-- [Running Jupyter Locally](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Local-Jupyter)
+- [Libraries]()
+- [Environment]()
+- [Jupyter](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Local-Jupyter)
+   - [Install]()
+   - [Configure]()
+   - [Run]()
 
