@@ -6,9 +6,9 @@
 Welcome to the [ibm-skills-ai-colab-sessions](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions) technical wiki!
 
 ### [Getting Started](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Getting-Started "")
-#### [Quick Start: Launch Notebooks on Google CoLab](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Quick-Start "")
+#### &nbsp;&nbsp;&nbsp;[Quick Start: Launch Notebooks on Google CoLab](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Quick-Start "")
 ### [Local Requirements](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Local-Requirements "")
 ### [Remote Requirements](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Remote-Requirements "")
-#### [Google CoLab](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Remote-Requirements#google-colab-1 "") 
-#### [CoLaboratory FAQ ](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Remote-Requirements#colaboratory-faq-2 "") 
+#### &nbsp;&nbsp;&nbsp;[Google CoLab](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Remote-Requirements#google-colab-1 "") 
+#### &nbsp;&nbsp;&nbsp;[CoLaboratory FAQ ](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Remote-Requirements#colaboratory-faq-2 "") 
 ### [Libraries]( "")
