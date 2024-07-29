@@ -21,6 +21,35 @@ Hardware requirements for local compute.
 
 > <hr>
 
+
+# Hardware Requirements for Machine Learning Frameworks
+
+## Minimum Requirements
+
+| Framework/Library | CPU | RAM | Storage | GPU | Python Version |
+|-------------------|-----|-----|---------|-----|----------------|
+| SciKit-Learn | 1 GHz dual-core | 4 GB | 5 GB | Not required | 3.8+ |
+| Hugging Face (Accelerate & Transformers) | 2 GHz quad-core | 8 GB | 10 GB | Not required | 3.7+ |
+| TensorFlow/Keras | 1.5 GHz dual-core | 4 GB | 8 GB | Optional | 3.8-3.11 |
+| PyTorch | 1.5 GHz dual-core | 4 GB | 5 GB | Not required | 3.8+ |
+
+## Optimum Requirements
+
+| Framework/Library | CPU | RAM | Storage | GPU | Python Version |
+|-------------------|-----|-----|---------|-----|----------------|
+| SciKit-Learn | 2.5 GHz quad-core+ | 16 GB+ | 20 GB+ SSD | Not required | 3.8+ |
+| Hugging Face (Accelerate & Transformers) | 3.5 GHz octa-core+ | 32 GB+ | 50 GB+ SSD | NVIDIA, 8 GB+ VRAM | 3.7+ |
+| TensorFlow/Keras | 3.5 GHz quad-core+ | 16 GB+ | 50 GB+ SSD | NVIDIA, 4 GB+ VRAM | 3.8-3.11 |
+| PyTorch | 3.5 GHz quad-core+ | 16 GB+ | 20 GB+ SSD | NVIDIA, 4 GB+ VRAM | 3.8+ |
+
+Notes:
+1. Requirements may vary based on the size and complexity of models and datasets.
+2. GPU requirements are generally for NVIDIA GPUs with CUDA support.
+3. macOS has limited GPU support for PyTorch and TensorFlow.
+4. For large models or datasets, more RAM and GPU memory will significantly improve performance.
+
+> <hr>
+
 ### SciKit-Learn
 
 Here's a concise list of the minimum and optimum hardware requirements to run scikit-learn using Jupyter Notebook on Mac, Linux, and Windows:
