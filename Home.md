@@ -51,6 +51,7 @@ Welcome to the [ibm-skills-ai-colab-sessions](https://github.com/iPoetDev/ibm-sk
 ### [Local Requirements]( "")
 #### &nbsp;&nbsp;&nbsp;&nbsp;[Libraries]( "")
 #### &nbsp;&nbsp;&nbsp;&nbsp;[Environment]( "")
+### [Notebook Requirements]( "")
 ####  &nbsp;&nbsp;&nbsp;&nbsp;[Jupyter]( "")
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Install]( "")
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Configure]( "")
