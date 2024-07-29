@@ -1,6 +1,6 @@
 # Programme for Artificial Intelligence 2024 | IBM
 
-## Getting Started
+## Hardware Compute
 
 * [Local Compute](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Getting-Started)
 * [Remote Compute](https://github.com/iPoetDev/ibm-skills-ai-colab-sessions/wiki/Getting-Started)
